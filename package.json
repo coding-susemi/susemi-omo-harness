@@ -1,0 +1,21 @@
+{
+  "name": "susemi-omo-harness",
+  "version": "1.0.0",
+  "description": "Unified modular OmO / Senpi agent harness — rules, curated skills, Windows headless guard, templates, and selective installer.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/coding-susemi/susemi-omo-harness.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "scan": "node scripts/secret-and-pii-scan.mjs",
+    "install:list": "node scripts/install.mjs --list",
+    "install:dry": "node scripts/install.mjs --preset full --dry-run",
+    "install:check": "node scripts/install.mjs --preset full --check"
+  }
+}

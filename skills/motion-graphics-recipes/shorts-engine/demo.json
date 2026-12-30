@@ -1,0 +1,71 @@
+[
+  {
+    "voice": "편집 없이 쇼츠 한 편, 가능할까요?",
+    "title": "편집 없이",
+    "second": "쇼츠 한 편?",
+    "ghost": "EDIT",
+    "file": "timeline.mov",
+    "code": "00:00:00",
+    "accents": [
+      2
+    ]
+  },
+  {
+    "voice": "지금 보는 이 영상도 코드로 만들었어요.",
+    "title": "이 영상도",
+    "second": "코드입니다",
+    "ghost": "CODE",
+    "file": "render.ts",
+    "code": "render(<Short />)",
+    "accents": [
+      4
+    ]
+  },
+  {
+    "voice": "먼저 목소리를 녹음하고, 말이 없는 구간은 잘라요.",
+    "title": "말 사이의",
+    "second": "공백 자르기",
+    "ghost": "VOICE",
+    "file": "voice.wav",
+    "code": "trim(silence > 80ms)",
+    "accents": [
+      1,
+      6
+    ]
+  },
+  {
+    "voice": "단어마다 시간을 찍으면 자막이 튀어나오고,",
+    "title": "말할 때마다",
+    "second": "자막이 톡!",
+    "ghost": "TYPE",
+    "file": "words.json",
+    "code": "caption.at(word.start)",
+    "accents": [
+      3
+    ]
+  },
+  {
+    "voice": "장면이 바뀌는 순간 효과음도 딱 맞죠.",
+    "title": "화면과 소리",
+    "second": "같은 순간에",
+    "ghost": "SYNC",
+    "file": "mix.wav",
+    "code": "pop.at(cut.frame)",
+    "accents": [
+      3,
+      4
+    ]
+  },
+  {
+    "voice": "직접 만들어 볼까요? 먼저 한 문장을 녹음해 보세요.",
+    "title": "지금 한 문장",
+    "second": "녹음해 보세요",
+    "ghost": "REC",
+    "file": "take_01.wav",
+    "code": "record(voice)",
+    "accents": [
+      5,
+      6
+    ]
+  }
+]

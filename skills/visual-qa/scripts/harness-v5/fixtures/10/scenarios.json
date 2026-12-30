@@ -1,0 +1,48 @@
+{
+  "scope": "Boundary contract only. A local calibration panel and three fixed rehearsal cases are not the 741-atom release bundle.",
+  "before": {
+    "Pass A": [39721, 118752],
+    "Pass B": [40170, 120099],
+    "Step 5": [12039, 23710],
+    "Before/After": [42201, 42201],
+    "total": [42201, 264783]
+  },
+  "caps": [49500, 130700, 133676],
+  "boundary": {
+    "A": 3, "B": 3, "pixel": 1, "code": 1, "XY": 1, "YX": 1,
+    "cross_family": 6, "separate_probes": 2, "reserved_retries": 2, "total": 20
+  },
+  "failures": {
+    "21_calls": ["CALL_CAP_EXCEEDED"],
+    "27_calls": ["CALL_CAP_EXCEEDED"],
+    "30_calls": ["CALL_CAP_EXCEEDED"],
+    "two_rounds": ["B3_CUMULATIVE:Pass A", "B3_CUMULATIVE:Pass B", "B3_CUMULATIVE:Step 5", "B3_CUMULATIVE:total", "CALL_CAP_EXCEEDED"],
+    "raised_cap": ["CALL_CAP_CHANGED"],
+    "split_bundle": ["BUNDLE_SPLIT"],
+    "omitted_atom": ["OBLIGATION_MISMATCH"],
+    "two_retries": ["RETRY_LIMIT"],
+    "slow_role": ["ROLE_TIME_LIMIT"],
+    "reused_probe": ["PROBE_REUSED"],
+    "calibration_omission_at_12": ["K_UNVERIFIED"],
+    "calibration_incorrect_at_12": ["K_UNVERIFIED"],
+    "calibration_test_leak": ["CALIBRATION_OVERLAP"],
+    "b1_file_plus_one": ["B1_FILE_CAP:workflow"],
+    "b1_sum_plus_one": ["B1_FILE_CAP:workflow", "B1_SUM_CAP"],
+    "b2_slot_plus_one": ["B2_FILE_CAP:attribution"],
+    "b2_part_plus_one": ["B2_PART_CAP:oracle-receipt-v5.md"],
+    "b2_sum_plus_one": ["B2_FILE_CAP:attribution", "B2_SUM_CAP", "B2_CHARGED_CAP"],
+    "l_omitted": ["L_MISSING"],
+    "cumulative_plus_one": ["B3_CUMULATIVE:Pass A"],
+    "peak_plus_one": ["B3_PEAK:Pass B"],
+    "total_plus_one": ["B3_CUMULATIVE:total"],
+    "repeated_direct_read": ["B3_PEAK:Step 5", "B3_CUMULATIVE:Step 5"],
+    "omitted_direct_read": ["B3_UNMATCHED"],
+    "unmeasured_original": ["B3_ORIGINAL_UNMEASURED"],
+    "merged_parent_missing": ["B3_MERGE_MISMATCH"],
+    "mismatched_condition": ["B3_UNMATCHED"],
+    "after_send_extra_return": ["AFTER_SEND_DRIFT"],
+    "after_send_same_size": ["AFTER_SEND_DRIFT"],
+    "after_send_timeout": ["AFTER_SEND_COST"],
+    "after_send_changed_slot": ["UNAUTHORIZED_SEND"]
+  }
+}

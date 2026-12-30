@@ -1,0 +1,39 @@
+{
+  "schema": "harness-v5-fixture-1-v1",
+  "todo": "1",
+  "expected_gates": {
+    "b1_bytes": 51973,
+    "b2_bytes": 134714,
+    "l_bytes": 2976
+  },
+  "required_routes": [
+    "Pass A",
+    "Pass B",
+    "Step 5",
+    "Before/After"
+  ],
+  "failure_cases": [
+    {
+      "name": "tamper_1_byte",
+      "description": "Flip exactly 1 byte in-place in an isolated copy of W/WORKFLOW.md while keeping byte length unchanged",
+      "target_rel_from_a": "extensions/design-workflow/WORKFLOW.md",
+      "mutation": "flip_1_byte_inplace",
+      "expected_reasons": [
+        "FILE_SHA_MISMATCH:extensions/design-workflow/WORKFLOW.md",
+        "RESTORE_SOURCE_SHA_MISMATCH:extensions/design-workflow/WORKFLOW.md"
+      ]
+    },
+    {
+      "name": "missing_path",
+      "description": "Delete S/SKILL.md in a separate isolated copy to verify missing baseline file and budget rejection",
+      "target_rel_from_a": "skills/super-stitch/SKILL.md",
+      "mutation": "delete_file",
+      "expected_reasons": [
+        "MISSING_BASELINE_FILE:skills/super-stitch/SKILL.md",
+        "B1_BYTES_MISMATCH",
+        "B2_BYTES_MISMATCH",
+        "MISSING_RESTORE_SOURCE:skills/super-stitch/SKILL.md"
+      ]
+    }
+  ]
+}

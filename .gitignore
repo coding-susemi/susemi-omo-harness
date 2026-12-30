@@ -1,0 +1,36 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets, auth, and runtime state (NEVER commit)
+.env
+.env.*
+auth.json
+bridge.secret
+state/
+sessions/
+memory/
+
+# Backups & temporary artifacts
+*.bak
+*.bak-*
+*.orig
+*.tmp
+*.log
+
+# Large binaries & archives
+*.zip
+*.dll
+*.exe
+*.woff2
+*.woff
+*.ttf
+*.otf
+*.mp4
+*.mov
+
+# OS files
+.DS_Store
+Thumbs.db

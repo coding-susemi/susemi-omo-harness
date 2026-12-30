@@ -1,0 +1,135 @@
+{
+  "schema": "harness-v5-fixture-2-v1",
+  "todo": "2",
+  "minimum_headings": {
+    "A": 47,
+    "B": 63,
+    "total": 110
+  },
+  "hig_counts_by_section": {
+    "A": {
+      "G": 7,
+      "H": 19,
+      "I": 5,
+      "J": 2
+    },
+    "B": {
+      "A": 13,
+      "B": 8,
+      "C": 8,
+      "D": 4,
+      "E": 7,
+      "F": 9
+    }
+  },
+  "common": [
+    "HB1",
+    "HB2",
+    "HB3",
+    "HB4",
+    "HB5",
+    "HB6",
+    "HB7",
+    "Major #1",
+    "Major #2",
+    "Major #3",
+    "Major #4",
+    "Major #5",
+    "Major #6",
+    "Major #7"
+  ],
+  "required_predicates": {
+    "HB1": [
+      "ellipsized",
+      "clipped",
+      "dropped"
+    ],
+    "HB2": [
+      "stop_steals_primary",
+      "competing_stops_ge_3"
+    ],
+    "HB3": [
+      "area_lt_40pct",
+      "relative_drop_gt_15pct",
+      "route_obstructed",
+      "marker_obstructed",
+      "live_content_obstructed"
+    ],
+    "HB4": [
+      "bar_teleport",
+      "two_line_collapse",
+      "borderless_collapse"
+    ],
+    "HB5": [
+      "missing_metric",
+      "missing_affordance",
+      "contradictory_mode",
+      "night_blend",
+      "night_false_disabled"
+    ],
+    "HB6": [
+      "omitted",
+      "substituted",
+      "flattened"
+    ],
+    "HB7": [
+      "gap_le_6dp",
+      "hit_content_overlap_gt_zero",
+      "hit_control_overlap_gt_zero"
+    ],
+    "HIG:H12": [
+      "false_empty",
+      "false_zero",
+      "false_signed_out",
+      "false_none",
+      "distinct_unknown",
+      "unknown_retry"
+    ],
+    "HIG:H15": [
+      "response_target",
+      "current_data",
+      "current_selection",
+      "no_prior_dialog",
+      "no_prior_error"
+    ],
+    "HIG:H17": [
+      "duplicate_while_pending",
+      "retry_after_refusal",
+      "leave_mid_request"
+    ],
+    "HIG:E3": [
+      "non_color_meaning",
+      "status_non_color_cue",
+      "focus_non_color_cue"
+    ]
+  },
+  "failure_cases": [
+    {
+      "name": "one_pass_common_deleted",
+      "mutation": "delete_heading",
+      "pass": "B",
+      "rule": "Major #6",
+      "expected_reasons": [
+        "MISSING_HEADING:B:Major #6"
+      ]
+    },
+    {
+      "name": "hb7_gap_or_overlap_merged",
+      "mutation": "merge_conditions",
+      "pass": "A",
+      "rule": "HB7",
+      "keep": "gap_le_6dp",
+      "absorb": "hit_content_overlap_gt_zero",
+      "expected_reasons": [
+        "MISSING_PREDICATE:A:HB7:hit_content_overlap_gt_zero"
+      ]
+    },
+    {
+      "name": "empty_applicable_set",
+      "mutation": "empty_applicable_cases",
+      "expected_reasons": [
+        "EMPTY_APPLICABLE_SET"
+      ]
+    }
+  ]
+}

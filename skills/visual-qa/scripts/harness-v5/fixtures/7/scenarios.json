@@ -1,0 +1,118 @@
+{
+  "scope": "Coverage accounting and boundary tests only. No product review, user test or model call.",
+  "denominator": {"A":349,"B":392,"total":741},
+  "budget": {"commercial-rubric-v5.md":9300,"hig-checklist-v5.md":14900},
+  "bars": [
+    ["iOS",44,44,0,[]],
+    ["iOS",44,44,8,[]],
+    ["iOS",44,44,-0.01,["HB7"]],
+    ["iOS",43.99,44,0,["D1_WIDTH"]],
+    ["Web",44,44,0,[]],
+    ["Web",44,44,10,[]],
+    ["Web",44,44,-0.01,["HB7"]],
+    ["Web",44,43.99,12,["D1_HEIGHT"]],
+    ["Android",48,48,8,[]],
+    ["Android",48,48,0,["SEPARATION"]],
+    ["Android",48,48,7.99,["SEPARATION"]],
+    ["Android",48,48,-1,["HB7","SEPARATION"]],
+    ["Android",47.99,48,8,["D1_WIDTH"]],
+    ["Android",48,47.99,8,["D1_HEIGHT"]],
+    ["Android",48,48,null,["UNVERIFIED"]]
+  ],
+  "delivery": [
+    [12,0,[]],
+    [6.001,0,[]],
+    [6,0,["gap_le_6dp"]],
+    [4.75,0,["gap_le_6dp"]],
+    [12,0.01,["hit_content_overlap_gt_zero"]],
+    [4.75,6,["gap_le_6dp","hit_content_overlap_gt_zero"]]
+  ],
+  "remove": {
+    "spacing_retained_overlap_deleted": [
+      "A|HB7|expand_content_overlap_gt_zero|neg2-r09v2-spacing|expand-vs-current-order|active-nav-solo"
+    ],
+    "delete_H15": [
+      "A|HIG:H15|response_target|Switch|current-target|release-A-after-B",
+      "A|HIG:H15|current_data|Switch|current-target|release-A-after-B",
+      "A|HIG:H15|current_selection|Switch|current-target|release-A-after-B",
+      "A|HIG:H15|no_prior_dialog|Switch|current-target|release-A-after-B",
+      "A|HIG:H15|no_prior_error|Switch|current-target|release-A-after-B"
+    ],
+    "delete_H17": [
+      "A|HIG:H17|duplicate_while_pending|Twice|request-log|second-press-held",
+      "A|HIG:H17|visible_reason|Twice|refusal|second-press-held",
+      "A|HIG:H17|retry_after_refusal|Twice|request-log|retry-after-refusal",
+      "A|HIG:H17|leave_mid_request|Twice|write-outcome|navigate-away",
+      "A|HIG:H17|leave_mid_request|Twice|write-outcome|close-dialog",
+      "A|HIG:H17|leave_mid_request|Twice|write-outcome|close-window"
+    ],
+    "delete_H12": [
+      "A|HIG:H12|false_empty|Held|read-result|pending",
+      "A|HIG:H12|false_zero|Held|read-result|pending",
+      "A|HIG:H12|false_signed_out|Held|read-result|pending",
+      "A|HIG:H12|false_none|Held|read-result|pending",
+      "A|HIG:H12|distinct_unknown|Held|read-result|pending",
+      "A|HIG:H12|unknown_retry|Held|read-result|pending",
+      "A|HIG:H12|false_empty|Failed|read-result|failure",
+      "A|HIG:H12|false_zero|Failed|read-result|failure",
+      "A|HIG:H12|false_signed_out|Failed|read-result|failure",
+      "A|HIG:H12|false_none|Failed|read-result|failure",
+      "A|HIG:H12|distinct_unknown|Failed|read-result|failure",
+      "A|HIG:H12|unknown_retry|Failed|read-result|failure"
+    ],
+    "delete_E3": [
+      "B|HIG:E3|non_color_meaning|target|meaning|rendered",
+      "B|HIG:E3|status_non_color_cue|target|status|rendered",
+      "B|HIG:E3|focus_non_color_cue|target|focus|focused"
+    ]
+  },
+  "faults": [
+    {
+      "name":"delivery_overlap_only",
+      "control":{"ink_end":712,"bar_start":724,"hit":[624,672],"row":[672,696]},
+      "inject":{"row":[666,696]},
+      "targets":[
+        "A|HB7|hit_content_overlap_gt_zero|target|hit-vs-content|interactive",
+        "B|HB7|hit_content_overlap_gt_zero|target|hit-vs-content|interactive"
+      ]
+    },
+    {
+      "name":"delivery_spacing_only",
+      "control":{"ink_end":712,"bar_start":724,"hit":[624,672],"row":[672,696]},
+      "inject":{"ink_end":719.25},
+      "targets":[
+        "A|HB7|gap_le_6dp|mobile|content-action-bar|rendered",
+        "B|HB7|gap_le_6dp|mobile|content-action-bar|rendered"
+      ]
+    },
+    {
+      "name":"ev_tag_loss",
+      "control":{"color":"green","tag":"READY"},
+      "inject":{"tag":""},
+      "targets":["B|HIG:E3|status_non_color_cue|target|status|rendered"]
+    },
+    {
+      "name":"ev_approved_badge_loss",
+      "control":{"assets":["stage-badge","dial"]},
+      "inject":{"assets":["dial"]},
+      "targets":[
+        "A|HB6|omitted|target|approved-asset|rendered",
+        "B|HB6|omitted|target|approved-asset|rendered",
+        "B|HIG:F4|preserved|target|stage-badge|rendered"
+      ]
+    },
+    {
+      "name":"voice_switch_then_old_response",
+      "control":{"held":"A","selected":"B","settled":"B","released":"A","shown":"B"},
+      "inject":{"shown":"A"},
+      "targets":[
+        "A|HIG:H15|response_target|Switch|current-target|release-A-after-B",
+        "A|HIG:H15|current_data|Switch|current-target|release-A-after-B"
+      ]
+    }
+  ],
+  "na":"A|HIG:J1|divider|mac|split-view|interaction",
+  "other_blocker":"A|HB5|night_blend|target|controls|dark-night",
+  "lint":"A|Major #2|target_width|android|hit-target|interactive",
+  "unproven":"B|HIG:E3|non_color_meaning|target|meaning|rendered"
+}

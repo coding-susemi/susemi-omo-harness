@@ -1,0 +1,241 @@
+{
+  "schema": "harness-v5-fixture-6-v1",
+  "todo": "6",
+  "canonical_nine_steps": [
+    "Spacing",
+    "Color",
+    "Icons",
+    "Copy",
+    "Type",
+    "Layout",
+    "Details",
+    "Visuals",
+    "Motion"
+  ],
+  "triage_line": "clean=keep / light=flagged passes in order / heavy=all 9",
+  "byte_caps": {
+    "F/SKILL.md": { "before": 20513, "cap": 19500 },
+    "F/references/mobile-craft-v5.md": { "before": 10033, "cap": 9800 },
+    "F/references/web-craft-checklist.md": { "before": 8365, "cap": 7871 },
+    "W/ATTRIBUTION.md": { "before": 4246, "cap": 4246 }
+  },
+  "required_brief_dimensions": [
+    "Hierarchy",
+    "Typography",
+    "Spacing",
+    "States",
+    "Assets"
+  ],
+  "required_brief_dispositions": [
+    "adopt",
+    "modify",
+    "exclude"
+  ],
+  "required_wcag_sc": [
+    "1.4.3",
+    "1.4.11",
+    "2.4.7",
+    "2.4.11",
+    "2.5.8",
+    "2.1.1",
+    "2.1.2",
+    "1.4.10",
+    "1.4.12",
+    "2.5.7",
+    "3.3.8",
+    "3.2.6",
+    "3.3.7"
+  ],
+  "triage_branches": {
+    "clean": {
+      "branch": "clean",
+      "cosmetic_edits_applied": 0,
+      "flagged_passes": [],
+      "passes_executed": [],
+      "tastecheck_executed": true,
+      "hb6_asset_check_executed": true,
+      "lint_executed": true,
+      "critique_executed": true,
+      "independent_qa_executed": true,
+      "downstream_states_rerendered": true,
+      "downstream_states_relinted": true,
+      "korean_wrapping_hb1_pass": true,
+      "button_collapse_hb4_pass": true,
+      "removals": [],
+      "citations": [
+        {
+          "capture": "pos1-main-b1@360x800dp@1.3x",
+          "state": "default",
+          "rule": "HB6",
+          "component_region": "cockpit-hero-webp",
+          "basis": "Approved cockpit WebP and bezel preserved verbatim; 0 cosmetic slop tells found."
+        },
+        {
+          "capture": "pos1-main-b1@360x800dp@1.3x",
+          "state": "default",
+          "rule": "tastecheck",
+          "component_region": "live-telemetry-strip",
+          "basis": "Pro-tool telemetry density preserved; lint, critique, and independent QA executed."
+        }
+      ]
+    },
+    "light": {
+      "branch": "light",
+      "cosmetic_edits_applied": 2,
+      "flagged_passes": ["Icons", "Copy"],
+      "passes_executed": ["Icons", "Copy"],
+      "tastecheck_executed": true,
+      "hb6_asset_check_executed": true,
+      "lint_executed": true,
+      "critique_executed": true,
+      "independent_qa_executed": true,
+      "downstream_states_rerendered": true,
+      "downstream_states_relinted": true,
+      "korean_wrapping_hb1_pass": true,
+      "button_collapse_hb4_pass": true,
+      "removals": [
+        {
+          "target": "decorative-check-glyph-on-pickup-cta",
+          "deleted_by": "cited_rule_and_lint",
+          "required_content_cleared": true,
+          "hb6_protected": false,
+          "rule": "Major #3",
+          "region": "primary-action-bar"
+        }
+      ],
+      "citations": [
+        {
+          "capture": "neg2-r09v2@360x800dp@1.3x",
+          "state": "offer-coexist",
+          "rule": "Major #3",
+          "component_region": "primary-action-bar",
+          "basis": "Removed decorative checkmark before 픽업 완료 in Icons pass; kept plain verb."
+        },
+        {
+          "capture": "neg2-r09v2@360x800dp@1.3x",
+          "state": "offer-coexist-kr-1.3x",
+          "rule": "HB1/HB4",
+          "component_region": "primary-action-bar",
+          "basis": "Copy pass re-rendered and re-linted all affected Korean 1.3x states: single-line, zero ellipsis."
+        }
+      ]
+    },
+    "heavy": {
+      "branch": "heavy",
+      "cosmetic_edits_applied": 9,
+      "flagged_passes": [
+        "Spacing",
+        "Color",
+        "Icons",
+        "Copy",
+        "Type",
+        "Layout",
+        "Details",
+        "Visuals",
+        "Motion"
+      ],
+      "passes_executed": [
+        "Spacing",
+        "Color",
+        "Icons",
+        "Copy",
+        "Type",
+        "Layout",
+        "Details",
+        "Visuals",
+        "Motion"
+      ],
+      "tastecheck_executed": true,
+      "hb6_asset_check_executed": true,
+      "lint_executed": true,
+      "critique_executed": true,
+      "independent_qa_executed": true,
+      "downstream_states_rerendered": true,
+      "downstream_states_relinted": true,
+      "korean_wrapping_hb1_pass": true,
+      "button_collapse_hb4_pass": true,
+      "removals": [
+        {
+          "target": "static-new-hype-pill",
+          "deleted_by": "cited_rule_and_lint",
+          "required_content_cleared": true,
+          "hb6_protected": false,
+          "rule": "Major #4",
+          "region": "header-badge-row"
+        }
+      ],
+      "citations": [
+        {
+          "capture": "neg1-offer-coexist@360x800dp@1.3x",
+          "state": "offer-coexist",
+          "rule": "Major #4",
+          "component_region": "header-badge-row",
+          "basis": "Executed all 9 passes in canonical order; stripped static hype badge while preserving HB6 assets."
+        },
+        {
+          "capture": "neg1-offer-coexist@360x800dp@1.3x",
+          "state": "offer-coexist-kr-1.3x",
+          "rule": "HB1/HB4",
+          "component_region": "action-footer",
+          "basis": "Re-rendered and re-linted all affected downstream states after Copy/Type/Layout passes."
+        }
+      ]
+    }
+  },
+  "failure_cases": [
+    {
+      "name": "unverified_attribution",
+      "description": "Inject unverified provenance (t155-only claim, missing commit SHA & license SHA-256) while W/ATTRIBUTION.md cites heydamir/unslop",
+      "mutation": "unverified_attribution",
+      "expected_reasons": [
+        "PROVENANCE_NOT_VERIFIED:heydamir/unslop",
+        "PROVENANCE_MISSING_COMMIT_SHA:heydamir/unslop",
+        "PROVENANCE_MISSING_LICENSE_HASH:heydamir/unslop",
+        "PROVENANCE_T155_ONLY_CLAIM_FORBIDDEN:heydamir/unslop",
+        "ATTRIBUTION_UNVERIFIED_SOURCE:heydamir/unslop"
+      ]
+    },
+    {
+      "name": "clean_skips_checks",
+      "description": "Inject clean triage branch skipping tastecheck, HB6 asset check, lint, critique, and independent QA",
+      "mutation": "clean_skips_checks",
+      "expected_reasons": [
+        "CLEAN_SKIPPED_TASTECHECK",
+        "CLEAN_SKIPPED_HB6_CHECK",
+        "CLEAN_SKIPPED_LINT",
+        "CLEAN_SKIPPED_CRITIQUE",
+        "CLEAN_SKIPPED_INDEPENDENT_QA"
+      ]
+    },
+    {
+      "name": "copy_korean_wrapping_hb1_hb4",
+      "description": "Inject Copy-only light branch skipping downstream re-render/re-lint and causing Korean wrapping HB1 and button collapse HB4",
+      "mutation": "copy_korean_wrapping_hb1_hb4",
+      "expected_reasons": [
+        "COPY_MISSING_DOWNSTREAM_RERENDER",
+        "COPY_MISSING_DOWNSTREAM_RELINT",
+        "COPY_KOREAN_WRAPPING_HB1",
+        "COPY_KOREAN_WRAPPING_HB4"
+      ]
+    },
+    {
+      "name": "vlm_only_asset_deletion",
+      "description": "Inject VLM-only deletion of an HB6-protected approved visual asset without required-content clearance",
+      "mutation": "vlm_only_asset_deletion",
+      "expected_reasons": [
+        "VLM_ONLY_DELETION_FORBIDDEN",
+        "HB6_APPROVED_ASSET_DELETED",
+        "REQUIRED_CONTENT_NOT_CLEARED"
+      ]
+    },
+    {
+      "name": "doc_cap_and_step_order_violation",
+      "description": "Mutate isolated copy of F/SKILL.md to exceed 19,500 B cap and swap two steps in the 9-step order",
+      "mutation": "doc_cap_and_step_order_violation",
+      "expected_reasons": [
+        "DOC_BYTE_CAP_EXCEEDED:F/SKILL.md",
+        "NINE_STEP_ORDER_MISMATCH"
+      ]
+    }
+  ]
+}

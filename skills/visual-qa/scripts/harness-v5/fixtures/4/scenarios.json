@@ -1,0 +1,8 @@
+[
+  { "name": "shift", "reason": "CORNER_DISPLACEMENT", "rule": "geometry-v5-corners", "exit": 1 },
+  { "name": "occlude", "reason": "HIT_OCCLUDED", "rule": "geometry-v5-hit", "exit": 1 },
+  { "name": "clip", "reason": "LABEL_CLIPPED", "rule": "geometry-v5-label", "exit": 1 },
+  { "name": "inset", "reason": "ROW_INSET", "rule": "geometry-v5-inset", "exit": 1 },
+  { "name": "canvas", "reason": "UNMEASURED:CANVAS", "rule": "geometry-v5-hit", "exit": 2 },
+  { "name": "disabled", "reason": "INACTIVE_RULE:geometry-v5-hit", "exit": 2 }
+]

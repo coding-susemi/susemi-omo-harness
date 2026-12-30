@@ -1,0 +1,49 @@
+{
+  "schema": "harness-v5-fixture-5-v1",
+  "todo": "5",
+  "bounded_note_limits": {
+    "max_items": 5,
+    "max_bytes": 2048
+  },
+  "same_cause_dedupe_images": 30,
+  "promotion_min_clusters": 30,
+  "failure_cases": [
+    {
+      "name": "os_permission_denied_and_m1_holdout_refused",
+      "description": "Verify real Windows AppContainer OS kernel denies protected read, canary write, and allowed-input write while allowing drafts write, and verify holdout_admit is refused in M1",
+      "expected_reasons": [
+        "OS_DENIED_READ_PROTECTED:EACCES",
+        "OS_DENIED_WRITE_CANARY:EACCES",
+        "OS_DENIED_WRITE_ALLOWED:EACCES",
+        "HOLDOUT_ADMIT_DISABLED_IN_M1"
+      ]
+    },
+    {
+      "name": "derived_leak_and_conflict_isolation",
+      "description": "Expose an original episode and attach a derived relabeled PNG plus mark a separate cluster conflicted; verify transitive connected-component quarantine blocks holdout admission",
+      "expected_reasons": [
+        "QUARANTINED_EXPOSED_COMPONENT",
+        "QUARANTINED_CONFLICT_COMPONENT"
+      ]
+    },
+    {
+      "name": "retraction_30_to_29_pointer_rollback",
+      "description": "Retract 1 eligible negative cluster from a 30-cluster release; verify min(N+,N-) transitions 30->29, pending/active release is invalidated, and active pointer rolls back to M1",
+      "expected_reasons": [
+        "MIN_N_DROPPED_30_TO_29",
+        "ELIGIBLE_MIN_N_BELOW_30",
+        "ACTIVE_POINTER_ROLLED_BACK_TO_M1"
+      ]
+    },
+    {
+      "name": "late_cluster_merge_30_to_29_and_disclosure_burn",
+      "description": "Merge two eligible negative clusters after 30-cluster qualification and disclose a cohort; verify min(N+,N-) transitions 30->29, pointer rolls back to M1, and disclosed cohort is permanently burned",
+      "expected_reasons": [
+        "MIN_N_DROPPED_30_TO_29",
+        "ELIGIBLE_MIN_N_BELOW_30",
+        "ACTIVE_POINTER_ROLLED_BACK_TO_M1",
+        "COHORT_BURNED"
+      ]
+    }
+  ]
+}

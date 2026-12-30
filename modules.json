@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30",
+  "branding": "OmO / Senpi",
+  "presets": {
+    "full": "Complete OmO harness: all 4 global rules, 12 curated skills, Windows headless Python guard, templates, and all active companion extensions.",
+    "lite": "Lightweight daily driver: all 4 global rules, Windows headless Python guard, core workflow/QA skills, and essential TUI/briefing/primary-agent extensions."
+  },
+  "bundled": {
+    "rules": [
+      {
+        "id": "rule:headless-browser-default",
+        "path": "rules/headless-browser-default.md",
+        "targetRel": ".omo/rules/headless-browser-default.md",
+        "presets": ["full", "lite"],
+        "summary": "Enforces zero-popup headless background browser routing for local QA and shared logged-in daemons."
+      },
+      {
+        "id": "rule:headless-subprocess-default",
+        "path": "rules/headless-subprocess-default.md",
+        "targetRel": ".omo/rules/headless-subprocess-default.md",
+        "presets": ["full", "lite"],
+        "summary": "Requires CREATE_NO_WINDOW / windowsHide:true on Windows so background subprocesses never pop consoles."
+      },
+      {
+        "id": "rule:image-generation-routing",
+        "path": "rules/image-generation-routing.md",
+        "targetRel": ".omo/rules/image-generation-routing.md",
+        "presets": ["full", "lite"],
+        "summary": "Routes macro concept art to GPT Image (gpt-image-2.6) and pixel-exact grids/layers to Nano Banana."
+      },
+      {
+        "id": "rule:workflow-routing",
+        "path": "rules/workflow-routing.md",
+        "targetRel": ".omo/rules/workflow-routing.md",
+        "presets": ["full", "lite"],
+        "summary": "Autonomously scales execution across direct edits, parallel tasks, mass-ulw DAGs, ulw-plan, and hyperplan."
+      }
+    ],
+    "runtime": [
+      {
+        "id": "runtime:py-headless",
+        "path": "runtime/py-headless/sitecustomize.py",
+        "targetRel": "py-headless/sitecustomize.py",
+        "presets": ["full", "lite"],
+        "summary": "Permanent Windows sitecustomize.py hook that injects CREATE_NO_WINDOW when OMO_HEADLESS_SUBPROCESS=1."
+      }
+    ],
+    "templates": [
+      {
+        "id": "template:boot-brief",
+        "path": "templates/boot-brief.template.md",
+        "targetRel": "templates/boot-brief.template.md",
+        "presets": ["full"],
+        "summary": "Sanitized Dori multi-lane lead boot-brief template with generic environment placeholders."
+      },
+      {
+        "id": "template:omo-cmd",
+        "path": "templates/omo.cmd.template",
+        "targetRel": "templates/omo.cmd.template",
+        "presets": ["full", "lite"],
+        "summary": "Portable Windows launcher template wiring %USERPROFILE%, OMO_HEADLESS_SUBPROCESS=1, and PYTHONPATH."
+      }
+    ],
+    "skills": [
+      {
+        "id": "skill:agent-browser-local",
+        "path": "skills/agent-browser-local",
+        "targetRel": ".omo/agent/skills/agent-browser-local",
+        "presets": ["full", "lite"],
+        "summary": "Isolated private-desktop headless browser CLI workflow for local/public QA."
+      },
+      {
+        "id": "skill:asset-pipeline",
+        "path": "skills/asset-pipeline",
+        "targetRel": ".omo/agent/skills/asset-pipeline",
+        "presets": ["full"],
+        "summary": "Game sprite sheet cutout, palette fitting, and 3D-to-sprite rendering workflow."
+      },
+      {
+        "id": "skill:delivery-loop-guard",
+        "path": "skills/delivery-loop-guard",
+        "targetRel": ".omo/agent/skills/delivery-loop-guard",
+        "presets": ["full", "lite"],
+        "summary": "Detects and breaks non-converging verify/fix loops before tokens burn endlessly."
+      },
+      {
+        "id": "skill:fal-assets",
+        "path": "skills/fal-assets",
+        "targetRel": ".omo/agent/skills/fal-assets",
+        "presets": ["full"],
+        "summary": "Generative game art, audio, PBR maps, and 3D asset workflow via fal.ai."
+      },
+      {
+        "id": "skill:frontend",
+        "path": "skills/frontend",
+        "targetRel": ".omo/agent/skills/frontend",
+        "presets": ["full"],
+        "summary": "Web/mobile/Compose UI craft, design-system catalog, and 2.5D parallax recipes."
+      },
+      {
+        "id": "skill:gflow-cli",
+        "path": "skills/gflow-cli",
+        "targetRel": ".omo/agent/skills/gflow-cli",
+        "presets": ["full"],
+        "summary": "Local Google Flow CLI wiring with NO-SPEND guardrails and headless auto-reauth."
+      },
+      {
+        "id": "skill:motion-graphics-recipes",
+        "path": "skills/motion-graphics-recipes",
+        "targetRel": ".omo/agent/skills/motion-graphics-recipes",
+        "presets": ["full"],
+        "summary": "Vertical 9:16 Korean tech shorts, kinetic captions, and Remotion/Python recipes."
+      },
+      {
+        "id": "skill:omo-check",
+        "path": "skills/omo-check",
+        "targetRel": ".omo/agent/skills/omo-check",
+        "presets": ["full", "lite"],
+        "summary": "OmO runtime upgrade check and custom-patch preservation ledger workflow."
+      },
+      {
+        "id": "skill:showcase-video",
+        "path": "skills/showcase-video",
+        "targetRel": ".omo/agent/skills/showcase-video",
+        "presets": ["full"],
+        "summary": "Automated demo recording, clip assembly, and showcase trailer production."
+      },
+      {
+        "id": "skill:super-stitch",
+        "path": "skills/super-stitch",
+        "targetRel": ".omo/agent/skills/super-stitch",
+        "presets": ["full"],
+        "summary": "4-stage hybrid UI mockup, Nano Banana layer/SVG decomposition, and dual-oracle QA pipeline."
+      },
+      {
+        "id": "skill:ulw-research",
+        "path": "skills/ulw-research",
+        "targetRel": ".omo/agent/skills/ulw-research",
+        "presets": ["full", "lite"],
+        "summary": "Maximum-saturation multi-source research workflow with fact-ledger verification."
+      },
+      {
+        "id": "skill:visual-qa",
+        "path": "skills/visual-qa",
+        "targetRel": ".omo/agent/skills/visual-qa",
+        "presets": ["full", "lite"],
+        "summary": "Review-only Before/After visual QA rubric, HIG checklists, and verification harness."
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "omo-primary-agents",
+      "displayName": "OmO Primary Agents",
+      "repo": "https://github.com/coding-susemi/omo-primary-agents",
+      "branch": "main",
+      "pinnedSha": "4b3ec5e13f5af37e56a6e11eb401dcc698c21402",
+      "presets": ["full", "lite"],
+      "category": "orchestration",
+      "status": "active",
+      "synergiesWith": ["omo-tui-dashboard", "omo-briefing", "omo-oracle-advisor"],
+      "summary": "Tab-switchable primary leads (Sisyphus, Hephaestus, Atlas) plus automatic Prometheus pinning for ulw-plan and hyperplan."
+    },
+    {
+      "id": "omo-tui-dashboard",
+      "displayName": "OmO TUI Dashboard",
+      "repo": "https://github.com/coding-susemi/omo-tui-dashboard",
+      "branch": "main",
+      "pinnedSha": "3dd5e551f9e36d199e264a8641f3dc4a66b17ffc",
+      "presets": ["full", "lite"],
+      "category": "observability",
+      "status": "active",
+      "synergiesWith": ["omo-primary-agents", "omo-agent-coordination", "omo-early-compaction"],
+      "summary": "Unified TUI dashboard for native Todo, background workers, workflow DAGs, collaboration pane, and quota telemetry."
+    },
+    {
+      "id": "omo-briefing",
+      "displayName": "OmO Briefing Board",
+      "repo": "https://github.com/coding-susemi/piomo-briefing",
+      "plannedRename": "omo-briefing",
+      "branch": "main",
+      "pinnedSha": "4e0c131e7c7deb8c31a7764076e92ab5f233c086",
+      "presets": ["full", "lite"],
+      "category": "reporting",
+      "status": "active",
+      "synergiesWith": ["omo-primary-agents", "omo-tui-dashboard", "susemi-dori"],
+      "summary": "Live local briefing dashboard (brief / plan_brief / board_question) keeping chat concise while rendering rich status boards."
+    },
+    {
+      "id": "omo-oracle-advisor",
+      "displayName": "OmO Oracle Advisor",
+      "repo": "https://github.com/coding-susemi/oracle-advisor-mod",
+      "plannedRename": "omo-oracle-advisor",
+      "branch": "master",
+      "pinnedSha": "d2950c3875b77191112e1fcc59268224b49a42aa",
+      "presets": ["full"],
+      "category": "governance",
+      "status": "active",
+      "synergiesWith": ["omo-primary-agents", "omo-dots-reviewer", "omo-self-improvement-loop"],
+      "summary": "Read-only oracle consultation and stop-decision advisor extension keeping main sessions grounded without runtime SDK coupling."
+    },
+    {
+      "id": "omo-self-improvement-loop",
+      "displayName": "OmO Self-Improvement Loop",
+      "repo": "https://github.com/coding-susemi/omo-self-improvement-loop",
+      "branch": "main",
+      "pinnedSha": "a252b49a0a5155e47e5b33dfd57c3dde70b1c7ff",
+      "presets": ["full"],
+      "category": "governance",
+      "status": "active",
+      "synergiesWith": ["omo-oracle-advisor", "omo-early-compaction", "susemi-dori"],
+      "summary": "Zero-token Tier-0 telemetry loop, deterministic failure clustering, 6-layer circuit breaker, and independent dead-man watchdog."
+    },
+    {
+      "id": "omo-dots-reviewer",
+      "displayName": "OmO Dots Reviewer",
+      "repo": "https://github.com/coding-susemi/omo-dots-reviewer",
+      "branch": "main",
+      "pinnedSha": "710f44241b20219e14d76d6a311bbc085f4ddfd2",
+      "presets": ["full"],
+      "category": "review",
+      "status": "active",
+      "synergiesWith": ["omo-oracle-advisor", "omo-primary-agents"],
+      "summary": "External deep-review provider extension and local MCP Events bridge for second-opinion architecture and diff reviews."
+    },
+    {
+      "id": "omo-early-compaction",
+      "displayName": "OmO Early Compaction",
+      "repo": "https://github.com/coding-susemi/omo-early-compaction",
+      "branch": "main",
+      "pinnedSha": "4283737b67e38dc08a300070337ce21b64993088",
+      "presets": ["full", "lite"],
+      "category": "runtime",
+      "status": "active",
+      "synergiesWith": ["omo-tui-dashboard", "omo-self-improvement-loop"],
+      "summary": "Removable extension that pre-computes compaction summaries in the background and applies them only at cache-cold idle points."
+    },
+    {
+      "id": "omo-agent-coordination",
+      "displayName": "OmO Agent Coordination",
+      "repo": "https://github.com/coding-susemi/omo-agent-coordination",
+      "branch": "main",
+      "pinnedSha": "04af3b60ea0a8998ac775a1fe3c3e2f30518dcfd",
+      "presets": ["full"],
+      "category": "orchestration",
+      "status": "active",
+      "synergiesWith": ["omo-tui-dashboard", "susemi-dori", "omo-primary-agents"],
+      "summary": "Cross-session coordination protocol allowing permitted sibling/descendant sessions to inspect, ask, and notify peers safely."
+    },
+    {
+      "id": "susemi-dori",
+      "displayName": "OmO Susemi Dori Superagent",
+      "repo": "https://github.com/coding-susemi/susemi-dori",
+      "branch": "main",
+      "pinnedSha": "043f848151ae667f448ed60aec2f744e2d543642",
+      "presets": ["full"],
+      "category": "orchestration",
+      "status": "active",
+      "synergiesWith": ["omo-agent-coordination", "omo-briefing", "omo-self-improvement-loop"],
+      "summary": "Always-on Discord-connected multi-lane orchestrator supervising worker panes, freshness checks, and completion claims."
+    },
+    {
+      "id": "subculture-3d-harness",
+      "displayName": "OmO Subculture 3D Harness Skill",
+      "repo": null,
+      "branch": null,
+      "pinnedSha": null,
+      "presets": ["full"],
+      "category": "skills",
+      "status": "pending_sync_v31a",
+      "synergiesWith": ["skill:asset-pipeline", "skill:fal-assets"],
+      "summary": "Stage 0-4 stylized anime/subculture 3D character production harness (excluded from v1 push; scheduled for sync after v3.1a completes)."
+    }
+  ]
+}

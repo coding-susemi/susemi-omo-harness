@@ -1,0 +1,44 @@
+{
+  "schema": "harness-v5-fixture-9-v1",
+  "scope": "Isolated comparator, HB3 occupancy, round-budget, and entrypoint integration checks; not a live UI release verdict.",
+  "budgets": {
+    "W/WORKFLOW.md": 7300,
+    "V/SKILL.md": 13400,
+    "S/SKILL.md": 9300,
+    "F/SKILL.md": 19500,
+    "B1": 49500,
+    "V/references/qa-pass-templates-v5.md": 10800,
+    "qa-pass-templates-v5+oracle-receipt-v5": 13200,
+    "B2_13_slots": 130700,
+    "B2_charged_with_L": 133676
+  },
+  "happy_cases": [
+    "entrypoints_and_budget_integration",
+    "after_2x_with_rubric_and_image_diff",
+    "hb3_600_to_510_exact_15pct_pass",
+    "hb3_exact_40pct_floor_pass",
+    "evidence_recapture_keeps_clock_within_budget"
+  ],
+  "failure_cases": [
+    { "name": "hb3_600_to_509_drop_gt_15", "expected_reasons": ["HB3_RELATIVE_DROP_GT_15"], "expected_verdict": "FAIL", "expected_band": "BLOCKED" },
+    { "name": "hb3_visible_below_40pct", "expected_reasons": ["HB3_VISIBLE_FLOOR_LT_40"], "expected_verdict": "FAIL", "expected_band": "BLOCKED" },
+    { "name": "hb3_obstruction", "expected_reasons": ["HB3_OBSTRUCTION"], "expected_verdict": "FAIL", "expected_band": "BLOCKED" },
+    { "name": "hb3_zero_denominator_unverified", "expected_reasons": ["HB3_BASE_UNVERIFIED"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "swap_first_first_order_hold", "expected_reasons": ["ORDER_SWAP_HOLD"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "swap_second_second_order_hold", "expected_reasons": ["ORDER_SWAP_HOLD"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "swap_before_2x_blocks_regression", "expected_reasons": ["BEFORE_2X_REGRESSION_BLOCKED"], "expected_verdict": "REVISE", "expected_band": "REVISE" },
+    { "name": "swap_after_2x_alone_no_auto_pass", "expected_reasons": ["AFTER_2X_REQUIRES_RUBRIC_GATE"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "mockup_baseline_substitution", "expected_reasons": ["MOCKUP_BASELINE_FORBIDDEN"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "unmatched_added_state", "expected_reasons": ["UNMATCHED_STATE_MATRIX"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "blind_leak_before_lock", "expected_reasons": ["BLIND_LEAK_BEFORE_LOCK"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "premature_reveal_before_lock", "expected_reasons": ["PREMATURE_REVEAL_BEFORE_LOCK"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "recapture_clock_reset_rejected", "expected_reasons": ["RECAPTURE_CLOCK_RESET_FORBIDDEN"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "revision_session_reused", "expected_reasons": ["REVISION_SESSION_REUSED"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "round_budget_exhausted_no_pass", "expected_reasons": ["ROUND_BUDGET_EXHAUSTED"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "round_time_exhausted_no_pass", "expected_reasons": ["ROUND_TIME_EXHAUSTED"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "step5_single_oracle_only_rejected", "expected_reasons": ["STEP5_DUAL_APPROVAL_REQUIRED"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "proxy_300ms_claim_rejected", "expected_reasons": ["PROXY_TIMING_CLAIM_FORBIDDEN"], "expected_verdict": "HOLD", "expected_band": "INCOMPLETE" },
+    { "name": "hb_fail_and_hold_co_preserved", "expected_reasons": ["HB1", "ORDER_SWAP_HOLD"], "expected_verdict": "FAIL", "expected_band": "BLOCKED", "expected_hold_band": "INCOMPLETE" },
+    { "name": "hb_fail_and_exhaustion_co_preserved", "expected_reasons": ["HB3_RELATIVE_DROP_GT_15", "ROUND_TIME_EXHAUSTED"], "expected_verdict": "FAIL", "expected_band": "BLOCKED", "expected_hold_band": "INCOMPLETE" }
+  ]
+}

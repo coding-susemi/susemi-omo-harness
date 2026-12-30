@@ -1,0 +1,22 @@
+{
+  "split": "calibration",
+  "scope": "Non-test native-pixel HB3 arithmetic panel, labelled before running compare.mjs. Exercises the calibration and packing protocol, NOT a VLM capability measurement.",
+  "viewport": 1200,
+  "samples": [
+    { "id": "cal-np-01", "before": 900, "after": 765, "gold": "PASS" },
+    { "id": "cal-np-02", "before": 900, "after": 764, "gold": "FAIL" },
+    { "id": "cal-np-03", "before": 520, "after": 480, "gold": "PASS" },
+    { "id": "cal-np-04", "before": 520, "after": 479, "gold": "FAIL" },
+    { "id": "cal-np-05", "before": 0, "after": 870, "gold": "UNVERIFIED" },
+    { "id": "cal-np-06", "before": 801, "after": 820, "obstructed": true, "gold": "FAIL" },
+    { "id": "cal-np-07", "before": 801, "after": 820, "gold": "PASS" },
+    { "id": "cal-np-08", "before": 802, "after": 681, "gold": "FAIL" },
+    { "id": "cal-np-09", "before": 802, "after": 682, "gold": "PASS" },
+    { "id": "cal-np-10", "before": 450, "after": 477, "gold": "FAIL" },
+    { "id": "cal-np-11", "before": 1100, "after": 934, "gold": "FAIL" },
+    { "id": "cal-np-12", "before": 1100, "after": 935, "gold": "PASS" },
+    { "id": "cal-np-13", "before": 1010, "after": 858, "gold": "FAIL" },
+    { "id": "cal-np-14", "before": 1010, "after": 859, "gold": "PASS" },
+    { "id": "cal-np-15", "before": 510, "after": 480, "obstructed": true, "gold": "FAIL" }
+  ]
+}

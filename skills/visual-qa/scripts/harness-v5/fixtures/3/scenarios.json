@@ -1,0 +1,71 @@
+{
+  "schema": "harness-v5-fixture-3-v1",
+  "lanes": {
+    "ev-exhaust-android": {
+      "tests": 6,
+      "lane_sha256": "0056468c80795655653b3922289c13de5c9073b5ec4d4a672a67c7201ca45527",
+      "witness_sha256": "886ec43971a990dbc5e209b6c89bd8d4fe0cbd0d27081a528dc3301b5ad87bb7",
+      "measurements": {
+        "single_line_labels": ["60 피크", "출발", "폰 출력", "80 상한", "시뮬레이터", "정차 배기음"],
+        "max_center_error_px": 0.5,
+        "grid_rows": 5, "max_inset_error_px": 0,
+        "hits_dp": [[56, 48], [96, 48]], "faces_dp": [[56, 40], [96, 40]], "gap_dp": 8,
+        "annulus_gap_dp": [-2, 4, 8, null],
+        "annulus_verdicts": ["HB7", "Major #2", "PASS", "UNMEASURED"],
+        "product_findings": {
+          "status": "NEEDS WORK", "band_width_dp": 46.4, "width_code": "TARGET",
+          "ignition_gap_dp_approx": 5.6, "gap_code": "Major #2"
+        }
+      }
+    },
+    "delivery-copilot-android": {
+      "tests": 6,
+      "lane_sha256": "ebbb3de597d6a6cf9f5455b28b7563d73159277938aa0d974b4f56ce9a71644b",
+      "witness_sha256": "f9f48dab7ad16042ba8204669d021a342f3924f73f2f92b52e25b6c54fc4ceba",
+      "measurements": {
+        "corner_distance_px": [0, 1, 2, 1.4142135], "corner_verdicts": ["PASS", "PASS", "FAIL", "FAIL"],
+        "target_counts": [10, 13], "min_sides_dp": [48, 48], "min_gaps_dp": [8, 8],
+        "hit_dp": [82, 48], "face_dp": [82, 34], "gap_misses": 16,
+        "outside_face_touch_px": [606, 1312.5], "shift_ended": true,
+        "single_line_labels": ["배민", "쿠팡이츠", "그라이더", "수락 후 배달앱 열기"],
+        "max_center_error_px": 0.5, "max_inset_error_px": 0,
+        "product_findings": {
+          "badge_height_px": 50, "target_radius_px": 28, "effective_radius_px": 25,
+          "radius_error_px": 3, "center_distance_px": 4.2426405, "badge_codes": ["RADIUS", "CORNER_CENTER"],
+          "road_text_codes": ["OVERFLOW"], "overflow_labels": ["추천 80%", "거절", "배민에서 수락", "운행 종료", "픽업 완료", "외부 내비"]
+        }
+      }
+    },
+    "voice-live-chat-android": {
+      "tests": 4,
+      "lane_sha256": "fb9b4ff223cc405cf43797fc642c4373d5571e4088a503668ab7f0b97c30d9aa",
+      "witness_sha256": "cbb8b90559b0e978633e8ec353493fdecc02aec9bb7fbf84f4ba55f77c151d25",
+      "measurements": {
+        "hit_dp": [53, 48], "face_dp": [53, 36], "gaps_dp": [8, 8, 8, 8],
+        "face_hit_center_error_px": 0, "dispatch_count": 9, "dispatch_results": [0, 0, 0, 1, 1, 1, 0, 1, 0],
+        "single_line_labels": ["전체", "완료", "거부", "불명", "취소", "배터리 최적화 제외 설정", "권한 온보딩 다시 열기"],
+        "max_center_error_px": 0.5, "max_inset_error_px": 0, "settings_corner_error_px": 0
+      }
+    }
+  },
+  "controls": {
+    "boundary": {"outer_px": 40, "inner_px": 32, "inset_px": 8, "shift_px": [1, 0]},
+    "korean": {"text": "한글 한글", "lines": 1, "visible_end": 5, "overflow": false, "ellipsized": false, "dy_px": 0},
+    "rows": {"token_px": 32, "left_px": [32, 32], "right_px": [32, 32]},
+    "badge": {"outer_px": 38, "inset_px": 10, "width_px": 167, "height_px": 56},
+    "annulus": {"inner_px": 136, "disc_radius_px": 120, "density": 2, "dispatch": true}
+  },
+  "failure_cases": [
+    {"name": "corner_center_shift", "check": "boundary", "inject": {"shift_px": [2, 0]}, "expected_reasons": ["BOUNDARY_CENTER_SHIFT_2PX_REJECTED"]},
+    {"name": "korean_two_lines", "check": "korean", "inject": {"lines": 2}, "expected_reasons": ["TWO_LINE_WRAP_REJECTED"]},
+    {"name": "row_inset_drift", "check": "rows", "inject": {"left_px": [32, 34], "right_px": [32, 30]}, "expected_reasons": ["ROW_INSET_DRIFT_REJECTED"]},
+    {"name": "fit_badge_height_clamp", "check": "badge", "inject": {"height_px": 50}, "expected_reasons": ["CLAMPED_RADIUS_3PX_REJECTED"]},
+    {"name": "annulus_intrusion", "check": "annulus", "inject": {"disc_radius_px": 140}, "expected_reasons": ["HB7"]},
+    {"name": "annulus_four_dp", "check": "annulus", "inject": {"disc_radius_px": 128}, "expected_reasons": ["Major #2"]},
+    {"name": "annulus_missing_dispatch", "check": "annulus", "inject": {"dispatch": false}, "expected_reasons": ["UNMEASURED"]},
+    {"name": "annulus_missing_edge", "check": "annulus", "inject": {"inner_px": null}, "expected_reasons": ["UNMEASURED"]},
+    {"name": "junit_failed_test", "check": "xml", "inject": "failure", "expected_reasons": ["JUNIT_FAILURES:1"]},
+    {"name": "junit_missing_report", "check": "xml", "inject": "missing", "expected_reasons": ["JUNIT_XML_MISSING"]},
+    {"name": "junit_green_without_measurements", "check": "xml", "inject": "strip_output", "expected_reasons": ["JUNIT_WITNESS_MISMATCH"]}
+  ]
+}

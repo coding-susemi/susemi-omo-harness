@@ -1,0 +1,21 @@
+@rem OmO / Senpi Windows launcher template with permanent headless Python subprocess guard.
+@rem Copy to %USERPROFILE%\.omo-stable-500\omo.cmd (or your OmO install directory) and adjust entry path.
+@echo off
+setlocal EnableExtensions
+if not defined BSK_HOME set "BSK_HOME=%USERPROFILE%\.bsk"
+if not defined BSK_DAEMON_IDLE set "BSK_DAEMON_IDLE=never"
+if not defined OMO_HEADLESS_SUBPROCESS set "OMO_HEADLESS_SUBPROCESS=1"
+if defined PYTHONPATH (set "PYTHONPATH=%USERPROFILE%\.omo-stable-500\py-headless;%PYTHONPATH%") else (set "PYTHONPATH=%USERPROFILE%\.omo-stable-500\py-headless")
+set "OMO_STABLE_NODE=%ProgramFiles%\nodejs\node.exe"
+set "OMO_STABLE_ENTRY=%USERPROFILE%\.omo-stable-500\staging\<RELEASE_DIR>\entry.mjs"
+if not exist "%OMO_STABLE_NODE%" (
+  echo OMO_STABLE_NODE_MISSING %OMO_STABLE_NODE% 1>&2
+  endlocal & exit /b 2
+)
+if not exist "%OMO_STABLE_ENTRY%" (
+  echo OMO_STABLE_ENTRY_MISSING %OMO_STABLE_ENTRY% 1>&2
+  endlocal & exit /b 2
+)
+"%OMO_STABLE_NODE%" "%OMO_STABLE_ENTRY%" %*
+set "OMO_STABLE_EXIT=%ERRORLEVEL%"
+endlocal & exit /b %OMO_STABLE_EXIT%

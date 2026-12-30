@@ -1,0 +1,10 @@
+[
+  { "width": 390, "height": 844, "stress": false, "theme": "light", "state": "default" },
+  { "width": 390, "height": 900, "stress": false, "theme": "light", "state": "default" },
+  { "width": 390, "height": 844, "stress": true, "theme": "light", "state": "default" },
+  { "width": 390, "height": 844, "stress": false, "theme": "dark", "state": "default" },
+  { "width": 390, "height": 844, "stress": false, "theme": "light", "state": "saved" },
+  { "width": 1440, "height": 900, "stress": false, "theme": "light", "state": "default" },
+  { "width": 1440, "height": 900, "stress": false, "theme": "dark", "state": "default" },
+  { "width": 1920, "height": 1080, "stress": false, "theme": "light", "state": "default" }
+]

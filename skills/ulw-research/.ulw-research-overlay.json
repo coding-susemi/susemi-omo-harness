@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "kind": "overlay",
+  "slug": "ulw-research",
+  "generator_version": "1.0.0",
+  "generated_at": "2026-12-27T07:59:30.185Z",
+  "upstream_path": "<USER_HOME>/.omo-stable-500/staging/memory-rollback-5.1.193-r1/package/plugin/skills/ulw-research",
+  "upstream_manifest_sha256": "67932a9b32b53d0dd67f83c929021cdcf0e087f187a96ec1fb26899207c3b23e",
+  "upstream_file_count": 99,
+  "delta_sha256": "070fb331ad85985dfc057395454f77c6379142b24e84d1c0d74935a3d922ba17",
+  "files": [
+    {
+      "path": "ATTRIBUTION.md",
+      "sha256": "64fd7d8ce311b57fa43ee31acdc0432a3aa7ac009c09d3aa142dd944ce66d5e3",
+      "bytes": 3735
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "023786390d6f79d4b2c296ecf8b63bc4b7f33be35aa9da0ce955c877bb8aa18b",
+      "bytes": 30927
+    },
+    {
+      "path": "references/deliverable-phase.md",
+      "sha256": "ee2374005ae030db15175394944d6cedef4a8464c73817f2bc310306f601df3b",
+      "bytes": 50285
+    },
+    {
+      "path": "references/fact-ledger-grammar.md",
+      "sha256": "070518c70abe5d585ac66afac3026dc37218c0e1e0001743df320527147b2764",
+      "bytes": 6934
+    },
+    {
+      "path": "references/fact-ledger.md",
+      "sha256": "6f29f74062ee76fae896526aef8d04f4022af0db48baa901b5e1b26ff36ff41d",
+      "bytes": 25526
+    },
+    {
+      "path": "references/fidelity-claim-kinds.md",
+      "sha256": "b6d9d123f57cbcca13dae60dbd8bcd83803acd29f7cf09125065d6ae94f7ea2e",
+      "bytes": 5305
+    },
+    {
+      "path": "references/latex-report.md",
+      "sha256": "6c17fe2879e5b7de38a3403a7d66005aad4f7b1c8965741d305ddde7e378eda5",
+      "bytes": 11890
+    },
+    {
+      "path": "references/notebooklm-lane.md",
+      "sha256": "adaefa477f7e8b6e40f7e9c265f1f196c2f6ceda4117e1a172b8de7ec749f570",
+      "bytes": 72940
+    },
+    {
+      "path": "references/report-gates.md",
+      "sha256": "ff0a7399df7afb6aca2428438d8f6405b339ff1f57d263a4f3ad99e61ac9036d",
+      "bytes": 34036
+    },
+    {
+      "path": "references/report-visualization.md",
+      "sha256": "c105821f16e7d166b1c60a5eb22f4a271d649dfbca4bd46301e091d3b5bf55eb",
+      "bytes": 15788
+    },
+    {
+      "path": "references/research-collection.md",
+      "sha256": "068ffef7d499001b619f23f9c2ab1fbc5ae587656a5d40b300a8c9edba4886ab",
+      "bytes": 33824
+    },
+    {
+      "path": "references/research-delivery.md",
+      "sha256": "6c9ec59436aef08ac04c49082d156a4b5cc6f181c43be32e5a11dbd8850b465e",
+      "bytes": 41432
+    },
+    {
+      "path": "references/research-visuals-rubric.md",
+      "sha256": "30c7649d598c37b8ca87fc47ba850672fa4cb5b72e148a7715b8e0c4c26e8c5f",
+      "bytes": 5049
+    },
+    {
+      "path": "references/unit-rules.md",
+      "sha256": "b10c2872eba62e0a48b868aa9eb800a407425df9face4302ff085f404dd8962d",
+      "bytes": 16729
+    },
+    {
+      "path": "scripts/claim-kinds.mjs",
+      "sha256": "39d201e7a04b7cf22f38351667023363eb920ed96435c40cbf289f1804992fcd",
+      "bytes": 11433
+    },
+    {
+      "path": "scripts/claims-index.mjs",
+      "sha256": "a24d136004e053decf63f5129bb1fecb73a33439807f806ac2eff0e2a7b0e793",
+      "bytes": 5444
+    },
+    {
+      "path": "scripts/cli-support.mjs",
+      "sha256": "695a832804837fad995ec26456129530a4290aab78826bbe63c7ef17ce84f428",
+      "bytes": 4160
+    },
+    {
+      "path": "scripts/contracts.mjs",
+      "sha256": "9939ec7789c6de026b508c29aa6ef5cb51d138e24c0bfd89dedd3385a2c9fc83",
+      "bytes": 26685
+    },
+    {
+      "path": "scripts/conversion-probe.mjs",
+      "sha256": "793dd5f0ae3c908a0a7e86339c0fe4d63680254d20ffad6098bda5c5d2b7a2ec",
+      "bytes": 13863
+    },
+    {
+      "path": "scripts/css-hiding.mjs",
+      "sha256": "fa153714c6d67b3f5e3c65143d0e303337490f31feae148dea3573fa77c61c6c",
+      "bytes": 9306
+    },
+    {
+      "path": "scripts/css-lite.mjs",
+      "sha256": "82e453b0d0d1ab13d1814b4964ac68dd9974efd2d3f972f2e54c78f61460e286",
+      "bytes": 7801
+    },
+    {
+      "path": "scripts/design-spec.mjs",
+      "sha256": "189cbdb1ee6e55d5ecc85f2742ae334c53c1d4efd9a4008338f91715fb757ee7",
+      "bytes": 7326
+    },
+    {
+      "path": "scripts/entities.mjs",
+      "sha256": "3d13d10afb3f9dac03d36070a53a55fc815468ffb016884b322917c448c696b8",
+      "bytes": 2510
+    },
+    {
+      "path": "scripts/entry-guard.mjs",
+      "sha256": "4c6848e281a3a3a5a3cc1def3a83c52fa5e32f4123c183147f382e62e61c061c",
+      "bytes": 794
+    },
+    {
+      "path": "scripts/fact-commands-fill.mjs",
+      "sha256": "9fac5e488378208c47ca6826a595193aecd1115bf899cd89a2b5229073b0937d",
+      "bytes": 6727
+    },
+    {
+      "path": "scripts/fact-commands-meaning.mjs",
+      "sha256": "cd8cd997584b331d0d1856313b709b61032649ca4aa3ae6e1c5927627365cfe7",
+      "bytes": 12900
+    },
+    {
+      "path": "scripts/fact-commands-polish.mjs",
+      "sha256": "9393e8fcb2712213449abd5aab54466b9216b298fd2abf24f22b4983180a99b4",
+      "bytes": 10514
+    },
+    {
+      "path": "scripts/fact-commands-verify.mjs",
+      "sha256": "d4bb813c75170f442fcc88c1e18c670376c9636644a1442eb93d0245b8d4fb00",
+      "bytes": 12867
+    },
+    {
+      "path": "scripts/fact-commands.mjs",
+      "sha256": "c95dd523af74b35481ba0b6056641f6c178133aadcc1ac0eef2ff171c17a836a",
+      "bytes": 14081
+    },
+    {
+      "path": "scripts/fact-derive.mjs",
+      "sha256": "83aaef226658776d29a9b05ada74008b654df4be7790f2774b3d982093694d21",
+      "bytes": 4981
+    },
+    {
+      "path": "scripts/fact-expr.mjs",
+      "sha256": "9942019731c0e1a903763f80ea6f89f8855aa43ec43dd37a9c32078f050c8fdd",
+      "bytes": 4644
+    },
+    {
+      "path": "scripts/fact-fill.mjs",
+      "sha256": "1bf071ccb5c4cd8412770620bcd9978457ecf020b9f1d61cc3e0310f71bca648",
+      "bytes": 12010
+    },
+    {
+      "path": "scripts/fact-ledger-kinds.mjs",
+      "sha256": "f275a42424130f248ff09fcb4d6a484b52546f9518932f4ed4aa7bf2fe521dc2",
+      "bytes": 16843
+    },
+    {
+      "path": "scripts/fact-ledger-schema.mjs",
+      "sha256": "cc9da06dba4dbb9480227bede2db222e8e429b54c203f16871e799cf72508e14",
+      "bytes": 12177
+    },
+    {
+      "path": "scripts/fact-ledger.mjs",
+      "sha256": "0fc55ee14e38e4b68a2dae8b2cc603f646838a640ca4df77fb10f96227868357",
+      "bytes": 5555
+    },
+    {
+      "path": "scripts/fact-locate.mjs",
+      "sha256": "0ea5993e1b35419607e2a5830ba58be59e34a63ed4b053955e2f8edbabef3f86",
+      "bytes": 12405
+    },
+    {
+      "path": "scripts/fact-pairs.mjs",
+      "sha256": "596d03255f100559ee80111f3da060ca988345d38eab07cf3a2b7c3d64511d9c",
+      "bytes": 8480
+    },
+    {
+      "path": "scripts/fact-recompute.mjs",
+      "sha256": "05084bc9e3696085acf61d6913fe26cef9cb0ee70a9795e4e4cc4278f4d99c50",
+      "bytes": 4916
+    },
+    {
+      "path": "scripts/fidelity-binding.mjs",
+      "sha256": "7ce13da55876289ce62a0f8c72f8c961a9b1c620bf9f7191a775469d259e9e66",
+      "bytes": 6890
+    },
+    {
+      "path": "scripts/fidelity-brief.mjs",
+      "sha256": "5b2a4ef49b9166dd6853a2bfecd3c10a8b1ee8ca861fe91b6b6583413792c2d8",
+      "bytes": 6461
+    },
+    {
+      "path": "scripts/fidelity-claims.mjs",
+      "sha256": "7e0a8d23ce6eef697313c3a530fe64027339835d6fe605db5e92802f6f166ab5",
+      "bytes": 5217
+    },
+    {
+      "path": "scripts/fidelity-csv.mjs",
+      "sha256": "b3223d003fab759fc373297a055cbe9c4d7a87f58b899be4371d7a232445a977",
+      "bytes": 1150
+    },
+    {
+      "path": "scripts/fidelity-lexicon.mjs",
+      "sha256": "2e03aef745e08e76795f569790a5883093ec0f6fe7e1878d48992503cfd42cc0",
+      "bytes": 8250
+    },
+    {
+      "path": "scripts/fidelity-originals.mjs",
+      "sha256": "efb9367d56b6d8b63c2701694e2695b6b06d6a09077fc2c49a3617f73eb45ec1",
+      "bytes": 10097
+    },
+    {
+      "path": "scripts/fidelity-policy.mjs",
+      "sha256": "6a8a355ba6dcbf63da8805a53c888540f9f8490c18621e3deb164d4f48fc8d7c",
+      "bytes": 10358
+    },
+    {
+      "path": "scripts/fidelity-records.mjs",
+      "sha256": "f13c829cdf94ff68319c19ef1d4d00b37ec5bde3c8f4f7b3e7a17335246f4d5f",
+      "bytes": 13679
+    },
+    {
+      "path": "scripts/fidelity-snapshot-readability.mjs",
+      "sha256": "bc4d0007ea7ed9ca938e741dd138463951cc766539eb73b1955ec3fc917e5c00",
+      "bytes": 2243
+    },
+    {
+      "path": "scripts/fidelity-sources.mjs",
+      "sha256": "93b3ff8c476a8505f4c252e079c1e13e36d78428634784e6c7a89c2e3b2cbd6a",
+      "bytes": 4371
+    },
+    {
+      "path": "scripts/fidelity-state.mjs",
+      "sha256": "59cb571edfc2a8971f9d45c48255513af7d6ecf7ed03638aecc3eeb4d38f9c89",
+      "bytes": 2092
+    },
+    {
+      "path": "scripts/fidelity-trace.mjs",
+      "sha256": "075ac2d3ed155548545e5f16db38fd201a8ff7967f3cf7435d5c6a5c8e0e2d08",
+      "bytes": 6203
+    },
+    {
+      "path": "scripts/fidelity-value-unit.mjs",
+      "sha256": "34f40eee51b5aea63b4a25566f9dbdfe0aa37a1b8923af64203bb810bcef7fda",
+      "bytes": 13593
+    },
+    {
+      "path": "scripts/fidelity-values.mjs",
+      "sha256": "fad7ee2efde789746f392230bce6b5565b00ab989bcf832cbb1b17adfeaa40ed",
+      "bytes": 16449
+    },
+    {
+      "path": "scripts/format-extract-css.mjs",
+      "sha256": "353110cb0b41478218f0f828e3265ec9322fc9d60de9472979e62db6628e6773",
+      "bytes": 5248
+    },
+    {
+      "path": "scripts/format-extract.mjs",
+      "sha256": "3287c7f0699d772b9f4bfeca81ec123cf09d30a5f5776fa6a73db28177a498ed",
+      "bytes": 10565
+    },
+    {
+      "path": "scripts/gates-fidelity.mjs",
+      "sha256": "50ea5a5bde6d2b573a347058d09eddfe65f9d55a455ddc14da0427de6791a839",
+      "bytes": 6409
+    },
+    {
+      "path": "scripts/gates-figures.mjs",
+      "sha256": "f6cfa505cff5d1d82fd9f1716cf14e1d13280debda0a04de86df0b675d6c2911",
+      "bytes": 10107
+    },
+    {
+      "path": "scripts/gates-layout.mjs",
+      "sha256": "12c29b9dd366aada18961e4d6ff6d7d7178da03a098408f0587021c0bafc1d72",
+      "bytes": 6702
+    },
+    {
+      "path": "scripts/gates-static.mjs",
+      "sha256": "d77faa24ce1320bb874493bb2aa20f5c4d6858e37e3122024a6c40042180d3d6",
+      "bytes": 8285
+    },
+    {
+      "path": "scripts/gates-structure.mjs",
+      "sha256": "ad3501625bb33949074f7d02119f05a0258a20afb7eb92b1de4cbceaceb17748",
+      "bytes": 4833
+    },
+    {
+      "path": "scripts/gates-text.mjs",
+      "sha256": "ff3b0e2bda719068460534f38b02e40322ef192dc6c698c0b24e16f9e9b586eb",
+      "bytes": 7350
+    },
+    {
+      "path": "scripts/html-foreign-object.mjs",
+      "sha256": "48f0fb8ec1b7233f5a8bade138f979af53e644a502acd3be863c7864d77cae5d",
+      "bytes": 2904
+    },
+    {
+      "path": "scripts/html-lite.mjs",
+      "sha256": "afdf7ce50917e7f68cc984a7bee010ae74ce953a322fc97fab90048121bf35da",
+      "bytes": 9949
+    },
+    {
+      "path": "scripts/html-markup.mjs",
+      "sha256": "f39b15a27d33d4b83c66b11818836d1a1687481b4c7000fab76e85e1de692aa1",
+      "bytes": 7213
+    },
+    {
+      "path": "scripts/html-text-map.mjs",
+      "sha256": "ec7d87bd63e4234c81681f46a1ed72da2f6feec125698ce7a8f8c2c2081e6f33",
+      "bytes": 4930
+    },
+    {
+      "path": "scripts/layout-probe.mjs",
+      "sha256": "3d48b1475415ece2f0593c2ed97dd4d6b8338691a9e74e22fc9c52c0154e4a39",
+      "bytes": 4736
+    },
+    {
+      "path": "scripts/lexicon.mjs",
+      "sha256": "36e304cb5ee443d2bbd5f9401392bd881d52973dc51359268b7d44290403336c",
+      "bytes": 2614
+    },
+    {
+      "path": "scripts/markdown-closers.mjs",
+      "sha256": "2973a18af22e7eeb20219a10d299866946d425ce435bfc71336643b4a75f7614",
+      "bytes": 4998
+    },
+    {
+      "path": "scripts/md-lite.mjs",
+      "sha256": "e2436bbda47e30e8c5eacd12e2a765a2277909bef97f097adaa52993d3b2dbc6",
+      "bytes": 7944
+    },
+    {
+      "path": "scripts/meaning-check.mjs",
+      "sha256": "aecf30dfd4907224dcb8e367ed09d47b09404247cad7b85694e89eeaa4d7c4c1",
+      "bytes": 9939
+    },
+    {
+      "path": "scripts/notebooklm-lane.mjs",
+      "sha256": "3edd8654799eb5c0b2b2cf4f4c9d85656327a7cfd63e9e92f650936b31208951",
+      "bytes": 214017
+    },
+    {
+      "path": "scripts/notebooklm-run-gates.mjs",
+      "sha256": "19726a1c3448902e46ba8f7f3c92641ecc3c8df06bfbaa1ed2db13f33e888082",
+      "bytes": 51991
+    },
+    {
+      "path": "scripts/number-grammar.mjs",
+      "sha256": "f05b06907019890f16402bc10b17be02b784bf046e5d48793f5e3474eb1b6099",
+      "bytes": 2167
+    },
+    {
+      "path": "scripts/numerals.mjs",
+      "sha256": "9c178caefc62e669e5c382c592c5f3045ad3acef2a6d6536f5e78d1ef16c6fd0",
+      "bytes": 12256
+    },
+    {
+      "path": "scripts/outcome-start.mjs",
+      "sha256": "bce637f9a4ff6855caee69c7429f57f366145ab24c67a664f914709cb93215ce",
+      "bytes": 3883
+    },
+    {
+      "path": "scripts/outcome.mjs",
+      "sha256": "c02f7c2380fed41f70221b91cd22fdda0bfbdc27679ddc51d593fef6fd404b87",
+      "bytes": 10779
+    },
+    {
+      "path": "scripts/overlay-lib.mjs",
+      "sha256": "c9981cb0688fa34a2b139f0c55aa4c0143688f26dd4ecd358aaa947db8585db1",
+      "bytes": 11010
+    },
+    {
+      "path": "scripts/particles-ko.mjs",
+      "sha256": "cb0b180cfb56b83549bfd55a01ddc76fc8bbff0d6bc100b155d9abc2fc4f21bc",
+      "bytes": 4935
+    },
+    {
+      "path": "scripts/placeholder.mjs",
+      "sha256": "45fe311dc883693ff4634b2f9703e4ce015715abba93d1f6dc7f2592d6c35318",
+      "bytes": 9505
+    },
+    {
+      "path": "scripts/polish-apply.mjs",
+      "sha256": "666021589e4186fbbe75671d9b8d76aa68e224b5104c4c3ccdc6f9baa3cd2334",
+      "bytes": 6880
+    },
+    {
+      "path": "scripts/polish-diff.mjs",
+      "sha256": "f3d82291484ef22eb5fa4d526a3f3aab5835b9ccf5d66c9e77db8db096409ba8",
+      "bytes": 1699
+    },
+    {
+      "path": "scripts/polish-project.mjs",
+      "sha256": "57bf82482d61353c717cc6624d9641b364ddca6fc3d7ae85951caa6683809edf",
+      "bytes": 5955
+    },
+    {
+      "path": "scripts/polish-rules.mjs",
+      "sha256": "a623834a4b82582ded5ae39e7d4777ef29f224b867f2cfd1d7ddf1e004e4a9b3",
+      "bytes": 10031
+    },
+    {
+      "path": "scripts/rational.mjs",
+      "sha256": "6716cae903c1a94fafb745d867703cd2606bd7fa4d792e3a38f7eba6c3ee2e69",
+      "bytes": 5307
+    },
+    {
+      "path": "scripts/raw-decode.mjs",
+      "sha256": "9973f671a539f8fb9888a5a08b2d76eba114f59756b9193f5d1ebf27edbeafb9",
+      "bytes": 4564
+    },
+    {
+      "path": "scripts/raw-locator.mjs",
+      "sha256": "3f139c2ca5e9f752d7177fa1e1fbaf37b03ee9146f05c5faac47cc91a305fe30",
+      "bytes": 2480
+    },
+    {
+      "path": "scripts/repair-tracker.mjs",
+      "sha256": "7ddee6fd50288a4f343217acdaab3d88634bc6cc2e4b5b6ca1733b5254d6e235",
+      "bytes": 7642
+    },
+    {
+      "path": "scripts/report-tools-commands.mjs",
+      "sha256": "8637b62379d9cc7aea7e710db4cffe4b3d8ac12256fbd35a87a6affaa995941b",
+      "bytes": 13186
+    },
+    {
+      "path": "scripts/report-tools.mjs",
+      "sha256": "e77ebd4820660a8f21363f236bb6670532836a59519e753326f38060da17920a",
+      "bytes": 2639
+    },
+    {
+      "path": "scripts/sentence-split.mjs",
+      "sha256": "8b89b143aaba8ff6df80bef67b5c652ca3f0746ce8c17b72015f558831838a0e",
+      "bytes": 3090
+    },
+    {
+      "path": "scripts/source-commands.mjs",
+      "sha256": "eb3687a9a4a1ec437f6d83d5b893c71e6d4e2d2d4c1d83550cc708bc0b106433",
+      "bytes": 12699
+    },
+    {
+      "path": "scripts/source-refresh.mjs",
+      "sha256": "520a9bc5a8e324702beeb00dee927a6074f53a6a6ae6f8265328b58a03e84854",
+      "bytes": 5290
+    },
+    {
+      "path": "scripts/source-snapshot.mjs",
+      "sha256": "63b2bbd38bb247e4f1ae899728bc50e133816583b73f3801029e8d1183464ccf",
+      "bytes": 10147
+    },
+    {
+      "path": "scripts/source-view.mjs",
+      "sha256": "66616b7b0a30e66731a82fd122fe4471d447f9f17fef09156d24fedf3d1d1ef4",
+      "bytes": 5077
+    },
+    {
+      "path": "scripts/sources-citation.mjs",
+      "sha256": "d3cbb38dea1e0522478dc9505765824bdb7fefff6321eb8684db03678f17c7ab",
+      "bytes": 12405
+    },
+    {
+      "path": "scripts/text-normalize.mjs",
+      "sha256": "9ae6c2248e5c34d217664fcf368840b9b722e63af07d004fad251675cac29e39",
+      "bytes": 2684
+    },
+    {
+      "path": "scripts/text-similarity.mjs",
+      "sha256": "d2bfda53c0316f23c892b2f76e610d8a73952ffbd81773165763faf1c63c3fe8",
+      "bytes": 1009
+    },
+    {
+      "path": "scripts/unit-algebra.mjs",
+      "sha256": "7bd6d431262517eabd5fcecf54fa33b03c3aadd1787a663c74316c69dda7a81c",
+      "bytes": 5150
+    },
+    {
+      "path": "scripts/unit-errors.mjs",
+      "sha256": "b035d0429c9b745021e7f0b1932f72c6f6b790105003627835bd42dfa5889aa2",
+      "bytes": 864
+    },
+    {
+      "path": "scripts/unit-metadata.mjs",
+      "sha256": "d4fcdab63ee923ced34d66163fb581c498a648fc76fb7946ea57765eaebfc880",
+      "bytes": 1662
+    },
+    {
+      "path": "scripts/unit-pairs.mjs",
+      "sha256": "0164865133ee402ced58730d82a62663407ebbcd3b70630628028f26fea4da40",
+      "bytes": 3786
+    },
+    {
+      "path": "scripts/unit-precision.mjs",
+      "sha256": "37a9b369bdcc21493f2d0969ef634078f1364384129b65504664f7d02287d66d",
+      "bytes": 2594
+    },
+    {
+      "path": "scripts/unit-rules-shapes.mjs",
+      "sha256": "ee1a9cb048e874feb3ed75154477d145ea9978b076be7f568c1516a11c58e921",
+      "bytes": 4114
+    },
+    {
+      "path": "scripts/unit-rules.mjs",
+      "sha256": "93f52c7fd9d87e0965f6ce9371c132758c2fc5398ed9ffe0c295844c5894fa43",
+      "bytes": 11679
+    },
+    {
+      "path": "scripts/units.mjs",
+      "sha256": "2cd9ab2dc32daa86fd998d32b44f8ecf78a149b57997cddbc32ce818ae9c6a87",
+      "bytes": 7211
+    }
+  ]
+}

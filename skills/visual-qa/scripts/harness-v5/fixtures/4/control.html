@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko" data-fault="none">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>저장 설정</title>
+<style>
+  :root {
+    --unit: 4px; --gap: 16px; --control: 48px; --pill: 999px; --panel: 480px;
+    --text: 16px; --body: "Malgun Gothic", sans-serif; --fault: 2px;
+    --paper: #fff; --ink: #17272e; --surface: #e5e7eb; --accent: #005953;
+  }
+  :root[data-theme="dark"] {
+    --paper: #121d22; --ink: #edf6f5; --surface: #344449; --accent: #88e3cf;
+  }
+  * { box-sizing: border-box }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: var(--text)/1.5 var(--body) }
+  main { margin: var(--gap) auto; max-width: var(--panel) }
+  #row { margin-inline: var(--gap); display: flex; align-items: center; gap: var(--gap) }
+  #pill { position: relative; flex: 1; min-width: 0; border-radius: var(--pill); background: var(--surface); padding: var(--unit) }
+  button {
+    border: none; padding: 0; background: var(--accent); color: var(--paper); font: inherit;
+    height: var(--control); cursor: pointer; white-space: nowrap; word-break: keep-all;
+  }
+  button:focus-visible { outline: var(--fault) solid var(--ink); outline-offset: var(--fault) }
+  #save { display: block; width: 100%; border-radius: var(--pill); overflow: hidden }
+  #swatch { width: var(--control); background: var(--surface); color: var(--ink) }
+  svg { display: block; height: 100%; width: 100%; fill: currentColor }
+  p { margin: var(--gap); overflow-wrap: anywhere }
+  [data-fault="shift"] #save { transform: translateX(var(--fault)) }
+  [data-fault="occlude"] #pill::after { content: ""; position: absolute; inset: 0; background: var(--surface) }
+  [data-fault="clip"] #save { text-indent: 100% }
+  [data-fault="inset"] #row { margin-right: calc(var(--gap) + var(--fault)) }
+</style>
+<main>
+  <div id="row" data-detect-inset="16">
+    <div id="pill">
+      <button id="save" data-detect-corners>변경 사항 <span>저장<wbr></span></button>
+    </div>
+    <button id="swatch" aria-label="색상 바꾸기">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect id="face" data-detect-hit="swatch" x="1" y="1" width="8" height="8" transform="translate(7 7)"/>
+      </svg>
+    </button>
+  </div>
+  <p id="status" role="status">저장할 변경 사항이 있습니다.</p>
+</main>
+<script>
+  const root = document.documentElement
+  const statusText = document.getElementById("status")
+  function save() {
+    root.dataset.state = "saved"
+    statusText.textContent = "변경 사항을 저장했습니다."
+  }
+  document.getElementById("save").addEventListener("click", save)
+  document.getElementById("swatch").addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"
+    root.style.colorScheme = root.dataset.theme
+  })
+  window.addEventListener("detect-state", event => { if (event.detail === "saved") save() })
+  if (root.dataset.fault === "canvas") document.querySelector("main").append(document.createElement("canvas"))
+  // Independent witness: a real text change must survive at least two frames before capture.
+  new MutationObserver(() => {
+    if (statusText.textContent.includes("Unbrokencontent")) {
+      requestAnimationFrame(() => requestAnimationFrame(() => { statusText.dataset.stressSettled = "true" }))
+    }
+  }).observe(statusText, { subtree: true, characterData: true })
+</script>
+</html>
